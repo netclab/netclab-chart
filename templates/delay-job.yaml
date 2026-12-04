@@ -14,5 +14,5 @@ spec:
       restartPolicy: Never
       containers:
       - name: sleep
-        image: alpine:3.24.4
+        image: alpine:3.25.0
         command: ["sh", "-c", "echo 'Delaying deployment...' && sleep 5"]
