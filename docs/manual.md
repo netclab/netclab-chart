@@ -37,7 +37,7 @@ kubectl -n kube-system wait --for=jsonpath='{.status.numberReady}'=1 --timeout=5
 
 - Add helm repo for netclab chart:
 ```bash
-helm repo add netclab https://netclab.github.io/netclab-chart
+helm repo add netclab https://netclab.dev/netclab-chart
 helm repo update
 ```
 

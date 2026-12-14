@@ -35,7 +35,7 @@ DOCKER_HUB = "https://registry-1.docker.io"
 
 CNI_PLUGINS = "v1.10.0"
 MULTUS = "v4.3.2"
-CHART_REPO = "https://netclab.github.io/netclab-chart"
+CHART_REPO = "https://netclab.dev/netclab-chart"
 CHART = "netclab"
 
 CROSSPLANE_REPO = "https://charts.crossplane.io/stable"
