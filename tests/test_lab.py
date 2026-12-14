@@ -81,7 +81,7 @@ def test_the_chart_is_the_release_of_the_packages_version():
     assert lab.chart_source(None) == [
         "netclab",
         "--repo",
-        "https://netclab.github.io/netclab-chart",
+        "https://netclab.dev/netclab-chart",
         "--version",
         version("netclab"),
     ]
