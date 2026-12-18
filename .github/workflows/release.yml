@@ -65,7 +65,7 @@ jobs:
         run: |
           set -euo pipefail
           repo_url="https://github.com/${{ github.repository }}/releases/download/${GITHUB_REF_NAME}"
-          index_url="https://netclab.github.io/netclab-chart/index.yaml"
+          index_url="https://netclab.dev/netclab-chart/index.yaml"
 
           # --merge takes a file path, not a URL. Handed a URL, helm merges
           # nothing and still exits 0 -- which is how every release up to
@@ -108,7 +108,7 @@ jobs:
             <h1>Netclab Helm Chart Repository</h1>
             <p>This is the Helm chart repository for <strong>netclab</strong>.</p>
             <p>To use with Helm:</p>
-            <pre><code>helm repo add netclab https://netclab.github.io/netclab-chart</code></pre>
+            <pre><code>helm repo add netclab https://netclab.dev/netclab-chart</code></pre>
             <p><a href="index.yaml">View index.yaml</a></p>
           </body>
           </html>
